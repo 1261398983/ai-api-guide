@@ -2701,9 +2701,27 @@
         "error": "Failed to parse URL from your-endpoint.example.com/v1/models"
       },
       "ok": false
+    },
+    {
+      "t": "2026-12-27T23:43:18.585Z",
+      "dir": {
+        "status": 0,
+        "ms": 13,
+        "ok": false,
+        "bytes": 0,
+        "error": "Failed to parse URL from your-endpoint.example.com/"
+      },
+      "api": {
+        "status": 0,
+        "ms": 0,
+        "ok": false,
+        "bytes": 0,
+        "error": "Failed to parse URL from your-endpoint.example.com/v1/models"
+      },
+      "ok": false
     }
   ],
-  "updatedAt": "2026-12-27T19:38:14.217Z",
+  "updatedAt": "2026-12-27T23:43:18.585Z",
   "summary": {
     "h24": {
       "total": 5,
@@ -2720,7 +2738,7 @@
       "p95Ms": null
     },
     "d30": {
-      "total": 83,
+      "total": 84,
       "up": 0,
       "uptime": 0,
       "avgMs": null,
